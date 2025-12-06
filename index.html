@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Makes the layout responsive on different screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Page title shown in the browser tab -->
+    <title>Simple Responsive Hero Section</title>
+
+    <!-- Main stylesheet for layout and styling -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Optional external JavaScript file (loaded after HTML via defer) -->
+    <script src="../custom-scripts.js" defer></script>
+  </head>
+
+  <body>
+    <main>
+      <!-- ================= HEADER START ================= -->
+      <header>
+        <nav class="nav container">
+          <!-- Website logo / brand name -->
+          <h2 class="nav_logo">
+            <a href="#">Agency</a>
+          </h2>
+
+          <!-- Navigation links container -->
+          <ul class="menu_items">
+            <!-- Close icon for mobile menu -->
+            <img src="times.svg" alt="close menu icon" id="menu_toggle" />
+
+            <!-- Navigation links -->
+            <li><a href="#" class="nav_link">Home</a></li>
+            <li><a href="#" class="nav_link">About</a></li>
+            <li><a href="#" class="nav_link">Service</a></li>
+            <li><a href="#" class="nav_link">Project</a></li>
+            <li><a href="#" class="nav_link">Contact</a></li>
+          </ul>
+
+          <!-- Hamburger icon to open mobile menu -->
+          <img src="images/bars.svg" alt="open menu icon" id="menu_toggle" />
+        </nav>
+      </header>
+      <!-- ================= HEADER END ================= -->
+
+      <!-- ================= HERO SECTION START ================= -->
+      <section class="hero">
+        <div class="row container">
+          <!-- Left column: text content -->
+          <div class="column">
+            <h2>
+              Top free tool and extension to <br />
+              radiply grow you business
+            </h2>
+
+            <!-- Hero description text -->
+            <p>
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+              Perferendis, architecto? Consectetur enim obcaecati velit
+              quibusdam iure, perspiciatis accusantium, voluptatibus possimus
+              cum voluptates dolorum optio ab vitae.
+            </p>
+
+            <!-- Call-to-action buttons -->
+            <div class="buttons">
+              <button class="btn">Read More</button>
+              <button class="btn">Contact Us</button>
+            </div>
+          </div>
+
+          <!-- Right column: hero image -->
+          <div class="column">
+            <img src="hero.png" alt="hero illustration" class="hero_img" />
+          </div>
+        </div>
+
+        <!-- Decorative curved background image at the bottom -->
+        <img
+          src="images/bg-bottom-hero.png"
+          alt="decorative background"
+          class="curveImg"
+        />
+      </section>
+      <!-- ================= HERO SECTION END ================= -->
+    </main>
+
+    <!-- ================= INLINE JAVASCRIPT ================= -->
+    <script src="scripts.js"></script>
+  </body>
+</html>
